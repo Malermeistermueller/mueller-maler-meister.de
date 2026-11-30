@@ -486,7 +486,10 @@ a.zeile:hover span span{text-decoration:underline; text-underline-offset:4px}
 .fuss-kontakt svg{width:16px; height:16px; flex:0 0 auto; margin-top:9px; color:var(--gelb)}
 .fuss-kontakt span{color:rgba(255,255,255,.84); font-size:15.5px; line-height:1.5; padding-top:5px}
 .fuss-unten{margin-top:48px; padding-top:22px; border-top:1px solid var(--linie-hell); display:flex; justify-content:space-between;
-  gap:20px; flex-wrap:wrap; font-size:14px; color:rgba(255,255,255,.55)}
+  gap:20px; flex-wrap:wrap; font-size:14px; color:rgba(255,255,255,.55); align-items:center}
+.fuss-rechts{display:flex; flex-wrap:wrap; align-items:center; gap:0 .5em; letter-spacing:.01em}
+.fuss-unten a{font-size:14px; letter-spacing:.01em; color:rgba(255,255,255,.7)}
+.fuss-unten .erstellt-von b{color:rgba(255,255,255,.9)}
 
 /* ── Mobil ────────────────────────────────────────────────────────────── */
 @media (max-width:1180px){
@@ -817,3 +820,4 @@ a:active,summary:active,button:active,.thema:active span{opacity:.7; transition-
 @media (prefers-reduced-motion:reduce){
   .pille:active,.kachel:active,.punkt-karte:active,.tugend:active,.kpi:active,.richtung:active,.filter-knopf:active,.thema:active span,.burger:active,.ref-knopf:active{transform:none; opacity:.7}
 }
+@media (max-width:700px){.fuss-rechts{gap:0 1.2em}.fuss-rechts .fuss-punkt{display:none}}
